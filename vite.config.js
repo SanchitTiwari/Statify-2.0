@@ -1,8 +1,9 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// https://vitejs.dev/config/
+const local = { host: "127.0.0.1", port: 5173, strictPort: true };
 export default defineConfig({
-	base: "/spotistats/",
-	plugins: [react()],
+  server: local,
+  preview: local,
+  plugins: [react()],
 });
